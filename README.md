@@ -1,232 +1,300 @@
 
+<!-- ===================================================== -->
+<!--                 DANISH | GITHUB PROFILE               -->
+<!-- ===================================================== -->
 
-\<div align="center">
+<div align="center">
 
-# Hi, I'm Danish 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:0077B6&height=220&section=header&text=DANISH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20%7C%20DEVOPS%20%7C%20PLATFORM%20ENGINEERING&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-### Cloud Engineer | DevOps Engineer | Platform Engineering Enthusiast
+<br/>
 
-Building scalable infrastructure, automating deployments, and engineering reliable cloud-native platforms.
+<a href="https://github.com/danishds-13">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;Building+Cloud-Native+Infrastructure;Kubernetes+%7C+Terraform+%7C+GitOps;Automating+Deployments+%26+Operations" />
+</a>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineering;Kubernetes+%7C+Docker+%7C+Terraform;CI%2FCD+%7C+GitOps+%7C+Automation;Observability+%7C+Cloud+Infrastructure](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=20\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Cloud+%26+DevOps+Engineering;Kubernetes+%7C+Docker+%7C+Terraform;CI%2FCD+%7C+GitOps+%7C+Automation;Observability+%7C+Cloud+Infrastructure)" alt="Typing SVG" />
+<br/>
 
-\<br/>
+<a href="https://github.com/danishds-13">
+<img src="https://komarev.com/ghpvc/?username=danishds-13&style=flat-square&color=0E7490&label=PROFILE+VIEWS" />
+</a>
 
+<a href="https://github.com/danishds-13?tab=followers">
+<img src="https://img.shields.io/github/followers/danishds-13?style=flat-square&color=0E7490&label=FOLLOWERS" />
+</a>
 
-\
+</div>
 
+<br/>
 
-\</div>
+<!-- ================= ABOUT ================= -->
 
----
+<h2>01 / ABOUT ME</h2>
 
-## 🚀 About Me
+<table>
+<tr>
+<td width="65%" valign="top">
 
-I'm a Cloud & DevOps Engineer passionate about building, automating, and maintaining reliable infrastructure and cloud-native environments.
+### Engineering reliable systems. Automating everything.
 
-My work revolves around application delivery, CI/CD automation, Kubernetes orchestration, infrastructure provisioning, cloud platforms, and observability.
+I'm a **Cloud & DevOps Engineer** focused on building, automating, and maintaining scalable cloud infrastructure and modern application delivery platforms.
 
-- ☁️ Working across **Azure, AWS, and Google Cloud Platform**
-- ⚙️ Automating infrastructure and deployments using **Terraform and CI/CD**
-- 🐳 Working with **Docker, Kubernetes, and Argo CD**
-- 🔐 Exploring secrets management and machine identity with **Vault and Teleport**
-- 📊 Focused on monitoring, logging, and observability
-- 🚀 Continuously learning and exploring Platform Engineering and cloud-native technologies
+I work across cloud environments, container orchestration, CI/CD automation, Infrastructure as Code, GitOps, and observability.
 
-> My goal is to engineer infrastructure that is scalable, secure, automated, and resilient.
+My approach is centered around automation, operational reliability, infrastructure consistency, and continuous improvement.
 
----
+<br/>
 
-## ☁️ Cloud Platforms
+- Cloud infrastructure across Azure, AWS & GCP
+- Containerized workloads using Docker & Kubernetes
+- CI/CD and application release engineering
+- Infrastructure provisioning with Terraform
+- GitOps-based deployments using Argo CD
+- Monitoring, logging & observability
+- Secrets management and secure access solutions
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=azure,aws,gcp&theme=dark](https://skillicons.dev/icons?i=azure,aws,gcp\&theme=dark)" alt="Cloud Platforms"/>
-\</p>
+</td>
+<td width="35%" align="center" valign="middle">
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,terraform,jenkins,githubactions,linux,python,go,bash&perline=3&theme=dark" />
 
-**Microsoft Azure · Amazon Web Services · Google Cloud Platform**
+</td>
+</tr>
+</table>
 
-\</div>
+<br/>
 
----
+<!-- ================= TECH STACK ================= -->
 
-## 🛠️ Technology Stack
+<h2>02 / TECHNOLOGY ECOSYSTEM</h2>
 
-### Containerization & Orchestration
+<p><i>Technologies and platforms I work with across infrastructure, delivery, automation, and operations.</i></p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes&theme=dark](https://skillicons.dev/icons?i=docker,kubernetes\&theme=dark)" />
-\</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### CI/CD & Release Engineering
+<h3 align="center">☁️ CLOUD & INFRASTRUCTURE</h3>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=githubactions,jenkins,azure&theme=dark](https://skillicons.dev/icons?i=githubactions,jenkins,azure\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+</p>
 
-- GitHub Actions
-- Jenkins
-- Azure DevOps
-- CI/CD Pipeline Design
-- Application Release & Deployment Support
-- Deployment Troubleshooting
+<h3 align="center">🐳 CONTAINERS & ORCHESTRATION</h3>
 
-### Infrastructure as Code & GitOps
+<p align="center">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=terraform,ansible,git,github&theme=dark](https://skillicons.dev/icons?i=terraform,ansible,git,github\&theme=dark)" />
-\</p>
+<h3 align="center">🏗️ INFRASTRUCTURE AS CODE</h3>
 
-- Terraform
-- Argo CD
-- GitOps Workflows
-- Infrastructure Provisioning
-- Configuration Governance
+<p align="center">
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
+</p>
 
-### Monitoring, Logging & Observability
+</td>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch\&theme=dark)" />
-\</p>
+<h3 align="center">⚙️ CI/CD & RELEASE ENGINEERING</h3>
 
-- Grafana
-- Prometheus
-- Dynatrace
-- Netcool
-- Elasticsearch
-- Kibana
-- Centralized Logging & Monitoring
+<p align="center">
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+</p>
 
-### Secrets Management & API Gateway
+<h3 align="center">🔄 GITOPS & DELIVERY</h3>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vault&theme=dark](https://skillicons.dev/icons?i=vault\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
 
-- HashiCorp Vault
-- Teleport
-- Gloo Gateway
-- Secrets Management
-- Machine Identity & Access Management
+<h3 align="center">🔐 SECURITY & ACCESS</h3>
 
-### Operating Systems & Programming
+<p align="center">
+<img src="https://img.shields.io/badge/HashiCorp_Vault-FFEC6E?style=for-the-badge&logo=vault&logoColor=black"/>
+<img src="https://img.shields.io/badge/Teleport-512FC9?style=for-the-badge&logo=teleport&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gloo_Gateway-0D9488?style=for-the-badge&logoColor=white"/>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,bash,python,go,javascript,nodejs&theme=dark](https://skillicons.dev/icons?i=linux,bash,python,go,javascript,nodejs\&theme=dark)" />
-\</p>
+<h3 align="center">📊 OBSERVABILITY & MONITORING</h3>
 
-- Linux Administration
-- Bash Scripting
-- Python
-- Go
-- JavaScript
-- Node.js
+<p align="center">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Netcool-333333?style=for-the-badge"/>
+</p>
 
----
+</td>
+<td width="50%" valign="top">
 
-## ⚙️ What I Work On
+<h3 align="center">💻 LANGUAGES & SYSTEMS</h3>
 
-| Area                   | Focus                                                 |
-| ---------------------- | ----------------------------------------------------- |
-| Cloud Engineering      | Multi-cloud infrastructure and environment management |
-| DevOps Delivery        | Application releases and deployment troubleshooting   |
-| CI/CD Automation       | Pipeline setup, integration, and release automation   |
-| Kubernetes             | Container orchestration and workload management       |
-| Infrastructure as Code | Automated provisioning using Terraform                |
-| GitOps                 | Declarative application delivery using Argo CD        |
-| Observability          | Monitoring, logging, and troubleshooting              |
-| Security               | Secrets management and machine identity               |
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,python,go,javascript,nodejs&theme=dark" />
+</p>
 
----
+<p align="center">
+<strong>Linux Administration · Bash Scripting · Python · Go · JavaScript · Node.js</strong>
+</p>
 
-## 🏗️ Areas of Engineering Interest
+</td>
+</tr>
+</table>
 
-**01 — Cloud Infrastructure**
+<br/>
 
-Designing and managing scalable cloud environments across Azure, AWS, and GCP.
+<!-- ================= ENGINEERING ================= -->
 
-**02 — Kubernetes & Container Platforms**
+<h2>03 / ENGINEERING FOCUS</h2>
 
-Deploying, managing, and troubleshooting containerized workloads.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-**03 — CI/CD & Automation**
+<h3>01. Cloud Engineering</h3>
+Multi-cloud infrastructure, environment management, and cloud resource operations.
 
-Building automated delivery pipelines and streamlining application releases.
+<h3>02. Platform Engineering</h3>
+Container platforms, Kubernetes orchestration, and reliable application environments.
 
-**04 — GitOps & Infrastructure as Code**
+<h3>03. CI/CD Automation</h3>
+Pipeline configuration, release support, deployment automation, and troubleshooting.
 
-Managing infrastructure and application deployments through declarative workflows.
+</td>
+<td width="50%" valign="top">
 
-**05 — Observability & Reliability**
+<h3>04. Infrastructure as Code</h3>
+Terraform-based provisioning and configuration governance.
 
-Building visibility into applications and infrastructure through monitoring and centralized logging.
+<h3>05. GitOps & Delivery</h3>
+Declarative application delivery and continuous reconciliation with Argo CD.
 
-**06 — Cloud Security**
+<h3>06. Observability & Security</h3>
+Infrastructure monitoring, centralized logging, secrets management, and secure access.
 
-Exploring secure secrets management, machine identity, and access control.
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-## 📊 GitHub Statistics
+<!-- ================= WORKFLOW ================= -->
 
-\<div align="center">
+<h2>04 / HOW I APPROACH DELIVERY</h2>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=danishds-13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=danishds-13\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=danishds-13&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=danishds-13\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+<table>
+<tr align="center">
+<td><b>01</b><br/>SOURCE</td>
+<td>→</td>
+<td><b>02</b><br/>BUILD</td>
+<td>→</td>
+<td><b>03</b><br/>DEPLOY</td>
+<td>→</td>
+<td><b>04</b><br/>OBSERVE</td>
+<td>→</td>
+<td><b>05</b><br/>IMPROVE</td>
+</tr>
+<tr align="center">
+<td>Git</td>
+<td></td>
+<td>CI/CD</td>
+<td></td>
+<td>Kubernetes</td>
+<td></td>
+<td>Monitoring</td>
+<td></td>
+<td>Automation</td>
+</tr>
+</table>
 
-\</div>
+</div>
 
----
+<br/>
 
-## 🔥 Contribution Streak
+<!-- ================= GITHUB STATS ================= -->
 
-\<div align="center">
+<h2>05 / GITHUB ANALYTICS</h2>
 
-\<img src="[https://streak-stats.demolab.com?user=danishds-13&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=danishds-13\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+<div align="center">
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=danishds-13&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danishds-13&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
 
-## 📈 Contribution Activity
+<br/><br/>
 
-\<div align="center">
+<img width="80%" src="https://streak-stats.demolab.com?user=danishds-13&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=danishds-13&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=danishds-13\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph"/>
+<br/><br/>
 
-\</div>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=danishds-13&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
 
----
+</div>
 
-## 🎯 Currently Exploring
+<br/>
 
-- Advanced Kubernetes & Platform Engineering
-- Cloud-Native Architecture
-- Advanced Terraform Workflows
-- DevSecOps & Cloud Security
-- AI-Driven DevOps & Agentic Automation
-- Scalable Observability Architectures
+<!-- ================= LEARNING ================= -->
 
----
+<h2>06 / CONTINUOUS LEARNING</h2>
 
-## 🤝 Let's Connect
+<p>
+I believe engineering is a continuous learning process. My current areas of exploration include:
+</p>
 
-I'm always interested in connecting with engineers, exploring new technologies, and discussing Cloud, DevOps, Kubernetes, and Platform Engineering.
+<p align="left">
+<img src="https://img.shields.io/badge/Advanced_Kubernetes-326CE5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Platform_Engineering-0E7490?style=flat-square"/>
+<img src="https://img.shields.io/badge/DevSecOps-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cloud_Native-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_Driven_DevOps-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Infrastructure_Automation-059669?style=flat-square"/>
+</p>
 
-\<div align="center">
+<br/>
 
-\<a href="[https://www.linkedin.com/in/danish-ds/](https://www.linkedin.com/in/danish-ds/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> \</a>
+<!-- ================= CONNECT ================= -->
 
-\<a href="mailto\:danishdeepasoman02\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<h2>07 / LET'S CONNECT</h2>
 
-\<a href="[https://github.com/danishds-13](https://github.com/danishds-13)">   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<p>
+Always open to connecting with engineers, sharing knowledge, and discussing cloud infrastructure, DevOps automation, Kubernetes, and emerging technologies.
+</p>
 
-\<br/>\<br/>
+<div align="center">
 
-### ☁️ Automate. Deploy. Observe. Scale.
+<a href="https://www.linkedin.com/in/danish-ds/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-*Building the future, one deployment at a time.*
+<a href="mailto:danishdeepasoman02@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\</div>
+<a href="https://github.com/danishds-13">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:123B5D,100:0F172A&height=120&section=footer" width="100%"/>
+
+<h3>BUILD • AUTOMATE • DEPLOY • OBSERVE • SCALE</h3>
+
+<sub>Designed & maintained by Danish | Cloud & DevOps Engineering</sub>
+
+</div>
