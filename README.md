@@ -1,6 +1,6 @@
 
 <!-- ========================================================= -->
-<!--              DANISH | CLOUD & DEVOPS PORTFOLIO            -->
+<!--              DANISH DS | CLOUD & DEVOPS PORTFOLIO         -->
 <!-- ========================================================= -->
 
 <div align="center">
@@ -40,7 +40,7 @@
 <!--                       ABOUT ME                            -->
 <!-- ========================================================= -->
 
-<h2>01 / ABOUT ME</h2>
+<h2>ABOUT ME</h2>
 
 <table width="100%">
 <tr>
@@ -79,7 +79,7 @@ I enjoy solving infrastructure challenges, streamlining deployment processes, an
 <!--                    TECH ECOSYSTEM                         -->
 <!-- ========================================================= -->
 
-<h2>02 / TECHNOLOGY ECOSYSTEM</h2>
+<h2>TECHNOLOGY ECOSYSTEM</h2>
 
 <p><i>The technologies and platforms I work with across infrastructure, delivery, automation, and operations.</i></p>
 
@@ -175,7 +175,7 @@ Linux Administration · Bash · Python · Go · JavaScript · Node.js
 <!--                    ENGINEERING FOCUS                       -->
 <!-- ========================================================= -->
 
-<h2>03 / ENGINEERING CAPABILITIES</h2>
+<h2>ENGINEERING CAPABILITIES</h2>
 
 <table width="100%">
 <tr>
@@ -218,7 +218,7 @@ Infrastructure monitoring, centralized logging, secrets management, and secure a
 <!--                  DEVOPS LIFECYCLE                          -->
 <!-- ========================================================= -->
 
-<h2>04 / THE DEVOPS ENGINEERING LIFECYCLE</h2>
+<h2>THE DEVOPS ENGINEERING LIFECYCLE</h2>
 
 <p><i>From source code to production operations — a continuous engineering workflow.</i></p>
 
@@ -281,7 +281,7 @@ Infrastructure monitoring, centralized logging, secrets management, and secure a
 <!--                  ENGINEERING PRINCIPLES                    -->
 <!-- ========================================================= -->
 
-<h2>05 / ENGINEERING PRINCIPLES</h2>
+<h2>ENGINEERING PRINCIPLES</h2>
 
 <table width="100%">
 <tr>
@@ -326,7 +326,7 @@ Infrastructure monitoring, centralized logging, secrets management, and secure a
 <!--                  FEATURED ENGINEERING WORK                 -->
 <!-- ========================================================= -->
 
-<h2>06 / FEATURED ENGINEERING WORK</h2>
+<h2>FEATURED ENGINEERING WORK</h2>
 
 <p><i>A portfolio of practical engineering implementations and technical explorations.</i></p>
 
@@ -402,7 +402,7 @@ Exploring secure credential management and machine identity workflows.
 <!--                  GITHUB ACHIEVEMENTS                        -->
 <!-- ========================================================= -->
 
-<h2>07 / GITHUB ACHIEVEMENTS</h2>
+<h2>GITHUB ACHIEVEMENTS</h2>
 
 <p>
 A showcase of my GitHub journey, contributions, and engineering projects.
@@ -428,7 +428,7 @@ A showcase of my GitHub journey, contributions, and engineering projects.
 <!--                    GITHUB ANALYTICS                        -->
 <!-- ========================================================= -->
 
-<h2>08 / GITHUB ANALYTICS</h2>
+<h2>GITHUB ANALYTICS</h2>
 
 <div align="center">
 
@@ -444,7 +444,7 @@ A showcase of my GitHub journey, contributions, and engineering projects.
 <!--                  CURRENT EXPLORATION                       -->
 <!-- ========================================================= -->
 
-<h2>09 / CURRENTLY EXPLORING</h2>
+<h2>CURRENTLY EXPLORING</h2>
 
 <p align="center">
 
@@ -466,7 +466,7 @@ A showcase of my GitHub journey, contributions, and engineering projects.
 <!--                       CONNECT                              -->
 <!-- ========================================================= -->
 
-<h2>10 / LET'S CONNECT</h2>
+<h2>LET'S CONNECT</h2>
 
 <p>
 Always interested in connecting with engineers, exchanging knowledge, and discussing cloud infrastructure, DevOps automation, Kubernetes, and emerging technologies.
@@ -492,6 +492,6 @@ Always interested in connecting with engineers, exchanging knowledge, and discus
 
 <h3>BUILD. AUTOMATE. DEPLOY. OBSERVE. SCALE.</h3>
 
-<sub>Designed & maintained by Danish | Cloud & DevOps Engineering</sub>
+<sub>Designed & maintained by Danish DS | Cloud & DevOps Engineering</sub>
 
 </div>
