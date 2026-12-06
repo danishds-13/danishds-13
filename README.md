@@ -438,7 +438,9 @@ A showcase of my GitHub journey, contributions, and engineering projects.
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=danishds-13&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com?user=danishds-13&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+<br/><br/>
 
 </div>
 
