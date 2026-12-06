@@ -399,14 +399,26 @@ Exploring secure credential management and machine identity workflows.
 <br/>
 
 <!-- ========================================================= -->
-<!--                    GITHUB TROPHIES                         -->
+<!--                  GITHUB ACHIEVEMENTS                        -->
 <!-- ========================================================= -->
 
 <h2>07 / GITHUB ACHIEVEMENTS</h2>
 
+<p>
+A showcase of my GitHub journey, contributions, and engineering projects.
+</p>
+
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=danishds-13&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+<a href="https://github.com/danishds-13">
+<img src="https://img.shields.io/badge/GITHUB_PROFILE-Explore_My_Achievements-123B5D?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub profile and achievements"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/danishds-13?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-Explore_Repositories-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories"/>
+</a>
 
 </div>
 
